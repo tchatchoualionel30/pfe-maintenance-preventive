@@ -1,0 +1,188 @@
+{
+  "demandes": 100000,
+  "activites": 110743,
+  "liens_demande_equipement": 320621,
+  "demandes_multi_equipements": 74292,
+  "demandes_multi_activites": 10743,
+  "effectifs_annuels": {
+    "2021": {
+      "Corrective": 3717,
+      "Prestation complémentaire": 878,
+      "Préventive": 12091
+    },
+    "2022": {
+      "Corrective": 3633,
+      "Prestation complémentaire": 855,
+      "Préventive": 12199
+    },
+    "2023": {
+      "Corrective": 3484,
+      "Prestation complémentaire": 860,
+      "Préventive": 12173
+    },
+    "2024": {
+      "Corrective": 3805,
+      "Prestation complémentaire": 832,
+      "Préventive": 12091
+    },
+    "2025": {
+      "Corrective": 3704,
+      "Prestation complémentaire": 864,
+      "Préventive": 12240
+    },
+    "2026": {
+      "Corrective": 3732,
+      "Prestation complémentaire": 779,
+      "Préventive": 12063
+    }
+  },
+  "preventif": 72857,
+  "entrainement_avant_validation": 48554,
+  "validation_2025": 12240,
+  "entrainement_final_2021_2025": 60794,
+  "proportion_entrainement_final": 0.8344290871158571,
+  "test_2026": 12063,
+  "classes_entrainement_min": [
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165,
+    180,
+    195,
+    210,
+    225,
+    240,
+    255,
+    270,
+    285,
+    300,
+    315,
+    330,
+    345,
+    360,
+    375,
+    390,
+    405,
+    420,
+    435,
+    450,
+    465,
+    480
+  ],
+  "essais_validation": [
+    {
+      "modele": "regression",
+      "critere": "mae",
+      "valeur": 16.103067136098044,
+      "depth": 4,
+      "learning_rate": 0.15,
+      "iterations": 210
+    },
+    {
+      "modele": "regression",
+      "critere": "mae",
+      "valeur": 16.103848146914384,
+      "depth": 6,
+      "learning_rate": 0.12,
+      "iterations": 210
+    },
+    {
+      "modele": "classification",
+      "critere": "1_accuracy",
+      "valeur": 0.7513888888888889,
+      "one_hot_max_size": 32,
+      "border_count": 16,
+      "boosting_type": "Plain",
+      "leaf_estimation_method": "Gradient",
+      "leaf_estimation_iterations": 1,
+      "depth": 4,
+      "learning_rate": 0.15,
+      "iterations": 210
+    },
+    {
+      "modele": "classification",
+      "critere": "1_accuracy",
+      "valeur": 0.7389705882352942,
+      "one_hot_max_size": 32,
+      "border_count": 16,
+      "boosting_type": "Plain",
+      "leaf_estimation_method": "Gradient",
+      "leaf_estimation_iterations": 1,
+      "depth": 6,
+      "learning_rate": 0.12,
+      "iterations": 210
+    }
+  ],
+  "variables": [
+    "code_domaine",
+    "frequence",
+    "operation",
+    "nb_famille__Accès motorisés",
+    "nb_famille__Alarme incendie",
+    "nb_famille__Automatisation",
+    "nb_famille__Chauffage",
+    "nb_famille__Communications GTB",
+    "nb_famille__Comptage des fluides",
+    "nb_famille__Comptage électrique",
+    "nb_famille__Contrôle d’accès",
+    "nb_famille__Distribution électrique",
+    "nb_famille__Désenfumage",
+    "nb_famille__Détection incendie",
+    "nb_famille__Eau chaude sanitaire",
+    "nb_famille__Eau froide",
+    "nb_famille__Instrumentation",
+    "nb_famille__Interphonie",
+    "nb_famille__Menuiserie",
+    "nb_famille__Protections solaires",
+    "nb_famille__Sanitaires",
+    "nb_famille__Serrurerie",
+    "nb_famille__Supervision",
+    "nb_famille__Terminaux CVC",
+    "nb_famille__Traitement de l’air",
+    "nb_famille__Vidéosurveillance",
+    "nb_famille__Éclairage de sécurité",
+    "nb_equipements",
+    "nb_familles"
+  ],
+  "mesures_test": {
+    "regression": {
+      "mae_min": 16.16795749870252,
+      "rmse_min": 21.668655421278537,
+      "mse_min2": 469.53062776610375,
+      "accuracy": 0.31294039625300507,
+      "a_un_quart_ou_moins": 0.7462488601508745,
+      "ecart_creneau_mae_min": 16.027107684655558
+    },
+    "classification": {
+      "mae_min": 22.21752466219017,
+      "rmse_min": 32.10351738621006,
+      "mse_min2": 1030.6358285666915,
+      "accuracy": 0.26030009118793,
+      "a_un_quart_ou_moins": 0.649009367487358,
+      "ecart_creneau_mae_min": 21.701069385724946
+    },
+    "methodes_simulees": {
+      "mae_min": 20.951007212136286,
+      "rmse_min": 28.700256390891813,
+      "mse_min2": 823.7047169029263,
+      "accuracy": 0.25590649092265605,
+      "a_un_quart_ou_moins": 0.6469369145320402,
+      "ecart_creneau_mae_min": 20.854265108182044
+    },
+    "mediane_historique": {
+      "mae_min": 37.720426096327614,
+      "rmse_min": 53.262852570818694,
+      "mse_min2": 2836.9314639807676,
+      "accuracy": 0.13611871010528062,
+      "a_un_quart_ou_moins": 0.40959960208903257,
+      "ecart_creneau_mae_min": 37.55657796568018
+    }
+  }
+}
